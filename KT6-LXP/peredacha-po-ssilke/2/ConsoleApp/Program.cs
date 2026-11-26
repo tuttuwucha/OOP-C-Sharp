@@ -18,7 +18,8 @@ namespace ConsoleApp
         {
             p.Name = null;
             p.Age = null;
-            Console.WriteLine();
+            p = null;
+            Console.WriteLine("Внутри ResetPersonWithRef: person установлен в null.");
         }
 
         static void Main(string[] args)
@@ -31,6 +32,12 @@ namespace ConsoleApp
             Console.WriteLine("--- Попытка сброса БЕЗ ref ---");
             ResetPersonWithoutRef(person1);
             Console.WriteLine($"person1 не null: Name: {person1.Name}, Age: {person1.Age}");
+            Console.WriteLine();
+            Console.WriteLine("--- Попытка сброса С ref ---");
+            ResetPersonWithRef(ref person2);
+            Console.WriteLine($"person2 is null : Name: null, Age: null;");
+
+
         }
     }
 }
