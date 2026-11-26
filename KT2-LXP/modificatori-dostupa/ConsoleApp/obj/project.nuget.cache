@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SZoHAEs6Twg=",
+  "success": true,
+  "projectFilePath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT2-LXP/modificatori-dostupa/ConsoleApp/ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "/home/tuttuwucha/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
