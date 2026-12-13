@@ -1,10 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "65cJ2FZ8wCg=",
+  "dgSpecHash": "WWKtdvWrKf8=",
   "success": true,
   "projectFilePath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/ConsoleApp.csproj",
-  "expectedPackageFiles": [
-    "/home/tuttuwucha/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
-  ],
+  "expectedPackageFiles": [],
   "logs": []
 }

@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections;
-using System.Globalization;
 
 namespace ConsoleApp
 {
@@ -34,11 +33,30 @@ namespace ConsoleApp
                     case 3:
                         Console.Write("Введите имя: ");
                         string tempFind = Console.ReadLine();
-                        Console.WriteLine($"Номер: {dickt.TryGetValue(tempFind)}");
+                        if (dickt.TryGetValue(tempFind, out string foundNumber))
+                        {
+                            Console.WriteLine($"Номер: {foundNumber}");
+                        }
+                        else
+                        {
+                            Console.WriteLine("Контакт не найден");
+                        }
                         Console.WriteLine();
                         break;
                     case 4:
-                    
+                        Console.Write("Введите имя: ");
+                        string tempKey = Console.ReadLine();
+                        if (dickt.ContainsKey(tempKey))
+                        {
+                            Console.Write("Введите новый номер: ");
+                            string newNumber = Console.ReadLine();
+                            dickt[tempKey] = newNumber;
+                        }
+                        else
+                        {
+                            Console.WriteLine("Такого номера нет");
+                        }
+                        Console.WriteLine();
                         break;
                     case 5:
                         foreach(var (name, number) in dickt){
@@ -48,7 +66,6 @@ namespace ConsoleApp
                         break;
                     case 0:
                         return;
-                        break;
                 }
             }
         }
