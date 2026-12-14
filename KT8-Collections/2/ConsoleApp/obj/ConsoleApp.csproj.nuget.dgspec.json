@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/ConsoleApp.csproj": {}
+    "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/ConsoleApp/ConsoleApp.csproj": {}
   },
   "projects": {
-    "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/ConsoleApp.csproj": {
+    "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/ConsoleApp/ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/ConsoleApp.csproj",
+        "projectUniqueName": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/ConsoleApp/ConsoleApp.csproj",
         "projectName": "ConsoleApp",
-        "projectPath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/ConsoleApp.csproj",
+        "projectPath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/ConsoleApp/ConsoleApp.csproj",
         "packagesPath": "/home/tuttuwucha/.nuget/packages/",
-        "outputPath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/KT8-Collections/2/ConsoleApp/obj/",
+        "outputPath": "/home/tuttuwucha/Documents/Sharaga/OOP-C-Sharp/ConsoleApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/tuttuwucha/.nuget/NuGet/NuGet.Config"
